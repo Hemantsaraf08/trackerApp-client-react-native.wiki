@@ -1,0 +1,1 @@
+![](https://github.com/Hemantsaraf08/trackerApp-client-react-native/blob/main/navigation%20outside%20react%20app.png)
